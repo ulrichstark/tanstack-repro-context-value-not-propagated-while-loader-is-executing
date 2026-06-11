@@ -8,5 +8,10 @@ export const Route = createFileRoute("/repro/")({
 function RouteComponent() {
     const { number } = Route.useRouteContext();
 
-    return <p>{number}</p>;
+    return (
+        <>
+            <p>number = {number}</p>
+            <p>number = undefined? {number === undefined ? "yes" : "no"}</p>
+        </>
+    );
 }
